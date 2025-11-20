@@ -1,0 +1,11 @@
+
+.env
+
+test.py
+
+
+#Ignore cursor AI rules
+.cursor/rules/codacy.mdc
+
+
+# git@github.com:salarymakage/segment_bot.git
