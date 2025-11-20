@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  telegram-bot:
+    build: .
+    container_name: ocr-kon-khmer-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Optional: mount a volume for persistent data if needed
+      - ./images:/app/images
+    # Keep container running in background
+    stdin_open: true
+    tty: true
+

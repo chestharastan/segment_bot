@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Downloaded images
+*_photo.jpg
+*_photo.png
+*_photo.jpeg
+*.jpg
+*.png
+*.jpeg
+*.gif
+*.bmp
+images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Environment (will be passed via env_file in docker-compose)
+.env
+.env.local
+.env.*.local
+
+# Test files
+test.py
+
+# Documentation
+README.md
+*.md
+
